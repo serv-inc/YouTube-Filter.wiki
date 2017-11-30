@@ -10,4 +10,4 @@
 }
 #+END_SRC
 
-In Linux, write this to a file in `/etc/chromium/policies/managed/`.
+In Linux, write this to a file in =/etc/chromium/policies/managed/=.

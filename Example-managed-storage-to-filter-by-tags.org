@@ -10,4 +10,4 @@
 }
 #+END_SRC
 
-In Linux, write this to a file in =/etc/chromium/policies/managed/=.
+In Linux with Chromium, write this to a file in =/etc/chromium/policies/managed/=. If you would like further instructions, feel welcome to [[https://github.com/serv-inc/YouTube-Filter/issues][open a new issue]].

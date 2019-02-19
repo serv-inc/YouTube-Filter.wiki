@@ -4,6 +4,7 @@
 	"extensions": {
 	    "dcnjfkkecmhafmahafoemckgfbcpkfag": {
 		"whitelist": "good news|praise"
+                "blacklist": "bad news"
 	    }
 	}
     }

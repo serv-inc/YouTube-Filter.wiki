@@ -3,7 +3,7 @@
     "3rdparty": {
 	"extensions": {
 	    "dcnjfkkecmhafmahafoemckgfbcpkfag": {
-		"whitelist": "good news|praise"
+		"whitelist": "good news|praise",
                 "blacklist": "bad news"
 	    }
 	}
